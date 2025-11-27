@@ -130,17 +130,17 @@ export default function Home() {
                   <img src="/product-3.svg" alt="Leather Tote" />
                 </div>
                 <span className="featured-category">Accessories</span>
+                <h3 className="featured-name">Leather Tote</h3>
+              </article>
+            </div>
+          </section>
+
+          <section className="about" id="about" aria-labelledby="about-title">
             <div className="about-container">
               <div className="about-visual">
                 <div className="about-image-main" aria-hidden="true">
                   <img src="/about-image.svg" alt="" />
                 </div>
-                <div className="about-image-accent" aria-hidden="true" />
-              </div>
-          <section className="about" id="about" aria-labelledby="about-title">
-            <div className="about-container">
-              <div className="about-visual">
-                <div className="about-image-main" aria-hidden="true" />
                 <div className="about-image-accent" aria-hidden="true" />
               </div>
               <div className="about-content">
