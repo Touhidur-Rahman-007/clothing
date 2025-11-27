@@ -1,0 +1,11 @@
+<svg width="800" height="1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9d8189;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6d3b47;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#grad5)"/>
+  <rect x="100" y="100" width="600" height="800" fill="none" stroke="#c9a9a6" stroke-width="2" stroke-dasharray="10,5"/>
+  <text x="50%" y="50%" text-anchor="middle" fill="#faf8f5" font-family="serif" font-size="42" opacity="0.6">Crafted with Care</text>
+</svg>

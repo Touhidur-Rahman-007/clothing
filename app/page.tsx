@@ -91,7 +91,9 @@ export default function Home() {
               </div>
             </div>
             <div className="hero-visual" aria-hidden="true">
-              <div className="hero-image-placeholder" />
+              <div className="hero-image-placeholder">
+                <img src="/hero-image.svg" alt="" />
+              </div>
             </div>
           </section>
 
@@ -110,23 +112,31 @@ export default function Home() {
             </div>
             <div className="featured-grid">
               <article className="featured-item">
-                <div className="featured-image" />
+                <div className="featured-image">
+                  <img src="/product-1.svg" alt="Silk Trench Coat" />
+                </div>
                 <span className="featured-category">Outerwear</span>
                 <h3 className="featured-name">Silk Trench Coat</h3>
               </article>
               <article className="featured-item">
-                <div className="featured-image" />
+                <div className="featured-image">
+                  <img src="/product-2.svg" alt="Midi Wrap Dress" />
+                </div>
                 <span className="featured-category">Dresses</span>
                 <h3 className="featured-name">Midi Wrap Dress</h3>
               </article>
               <article className="featured-item">
-                <div className="featured-image" />
+                <div className="featured-image">
+                  <img src="/product-3.svg" alt="Leather Tote" />
+                </div>
                 <span className="featured-category">Accessories</span>
-                <h3 className="featured-name">Leather Tote</h3>
-              </article>
-            </div>
-          </section>
-
+            <div className="about-container">
+              <div className="about-visual">
+                <div className="about-image-main" aria-hidden="true">
+                  <img src="/about-image.svg" alt="" />
+                </div>
+                <div className="about-image-accent" aria-hidden="true" />
+              </div>
           <section className="about" id="about" aria-labelledby="about-title">
             <div className="about-container">
               <div className="about-visual">
